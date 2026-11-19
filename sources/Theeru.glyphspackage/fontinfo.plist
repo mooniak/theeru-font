@@ -1441,7 +1441,6 @@ pos = 800;
 }
 );
 name = Bold;
-weightClass = Bold;
 userData = {
 "Letterink-NibData" = {
 MainAxisWidth = 140;
@@ -1469,7 +1468,7 @@ instanceInterpolations = {
 m01 = 0.5;
 };
 name = Medium;
-weightClass = Medium;
+weightClass = 500;
 },
 {
 axesValues = (
@@ -1479,7 +1478,7 @@ instanceInterpolations = {
 "E709769C-42F1-4D29-B095-21FC93F07D45" = 1;
 };
 name = Bold;
-weightClass = Bold;
+weightClass = 700;
 }
 );
 kerningLTR = {
