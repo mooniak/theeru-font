@@ -9,7 +9,7 @@ shapes = (
 ref = "rVocalicMatra-sinhala";
 },
 {
-pos = (558,0);
+pos = (391,0);
 ref = "rVocalicMatra-sinhala";
 }
 );
@@ -20,11 +20,11 @@ shapes = (
 ref = "rVocalicMatra-sinhala";
 },
 {
-pos = (558,0);
+pos = (391,0);
 ref = "rVocalicMatra-sinhala";
 }
 );
-width = 1116;
+width = 782;
 },
 {
 layerId = "E709769C-42F1-4D29-B095-21FC93F07D45";
@@ -33,11 +33,11 @@ shapes = (
 ref = "rVocalicMatra-sinhala";
 },
 {
-pos = (558,0);
+pos = (391,0);
 ref = "rVocalicMatra-sinhala";
 }
 );
-width = 1116;
+width = 782;
 }
 );
 script = sinhala;

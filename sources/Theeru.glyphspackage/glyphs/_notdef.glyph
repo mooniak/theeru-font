@@ -3,11 +3,11 @@ glyphname = .notdef;
 layers = (
 {
 layerId = m01;
-width = 600;
+width = 421;
 },
 {
 layerId = "E709769C-42F1-4D29-B095-21FC93F07D45";
-width = 600;
+width = 421;
 }
 );
 }

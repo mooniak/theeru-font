@@ -9,7 +9,7 @@ shapes = (
 ref = "aaMatra-sinhala";
 },
 {
-pos = (480,0);
+pos = (337,0);
 ref = "virama-sinhala";
 }
 );
@@ -20,11 +20,11 @@ shapes = (
 ref = "aaMatra-sinhala";
 },
 {
-pos = (480,0);
+pos = (337,0);
 ref = "virama-sinhala";
 }
 );
-width = 510;
+width = 358;
 },
 {
 layerId = "E709769C-42F1-4D29-B095-21FC93F07D45";
@@ -33,11 +33,11 @@ shapes = (
 ref = "aaMatra-sinhala";
 },
 {
-pos = (470,0);
+pos = (330,0);
 ref = "virama-sinhala";
 }
 );
-width = 510;
+width = 358;
 }
 );
 script = sinhala;

@@ -10,15 +10,15 @@ ref = "eMatra-sinhala";
 },
 {
 alignment = 1;
-pos = (732,0);
+pos = (513,0);
 ref = dottedCircle;
 },
 {
-pos = (1434,0);
+pos = (1006,0);
 ref = "aaMatra-sinhala";
 },
 {
-pos = (1914,0);
+pos = (1342,0);
 ref = "virama-sinhala";
 }
 );
@@ -30,19 +30,19 @@ ref = "eMatra-sinhala";
 },
 {
 alignment = 1;
-pos = (732,0);
+pos = (513,0);
 ref = dottedCircle;
 },
 {
-pos = (1434,0);
+pos = (1005,0);
 ref = "aaMatra-sinhala";
 },
 {
-pos = (1914,0);
+pos = (1342,0);
 ref = "virama-sinhala";
 }
 );
-width = 1944;
+width = 1363;
 },
 {
 layerId = "E709769C-42F1-4D29-B095-21FC93F07D45";
@@ -52,19 +52,19 @@ ref = "eMatra-sinhala";
 },
 {
 alignment = 1;
-pos = (732,0);
+pos = (513,0);
 ref = dottedCircle;
 },
 {
-pos = (1392,0);
+pos = (976,0);
 ref = "aaMatra-sinhala";
 },
 {
-pos = (1862,0);
+pos = (1306,0);
 ref = "virama-sinhala";
 }
 );
-width = 1902;
+width = 1334;
 }
 );
 script = sinhala;

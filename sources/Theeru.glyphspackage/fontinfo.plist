@@ -1379,24 +1379,24 @@ value = "a-sinhala";
 );
 guides = (
 {
-pos = (0,891);
+pos = (0,625);
 }
 );
 id = m01;
 metricValues = (
 {
-over = 16;
-pos = 1520;
+over = 11;
+pos = 1066;
 },
 {
-over = -16;
+over = -11;
 },
 {
-over = -16;
-pos = -540;
+over = -11;
+pos = -379;
 },
 {
-pos = 760;
+pos = 533;
 },
 {
 }
@@ -1404,8 +1404,8 @@ pos = 760;
 name = Regular;
 userData = {
 "Letterink-NibData" = {
-MainAxisWidth = 90;
-MinorAxisWidth = 120;
+MainAxisWidth = 63.126;
+MinorAxisWidth = 84.168;
 };
 };
 },
@@ -1423,19 +1423,19 @@ iconName = Bold;
 id = "E709769C-42F1-4D29-B095-21FC93F07D45";
 metricValues = (
 {
-over = 16;
-pos = 1520;
+over = 11;
+pos = 1066;
 },
 {
-over = -16;
+over = -11;
 },
 {
-over = -16;
-pos = -580;
+over = -11;
+pos = -407;
 },
 {
-over = 16;
-pos = 800;
+over = 11;
+pos = 561;
 },
 {
 }
@@ -1443,8 +1443,8 @@ pos = 800;
 name = Bold;
 userData = {
 "Letterink-NibData" = {
-MainAxisWidth = 140;
-MinorAxisWidth = 180;
+MainAxisWidth = 98.196;
+MinorAxisWidth = 126.252;
 };
 };
 }
@@ -1464,8 +1464,8 @@ axesValues = (
 500
 );
 instanceInterpolations = {
-"E709769C-42F1-4D29-B095-21FC93F07D45" = 0.5;
-m01 = 0.5;
+"E709769C-42F1-4D29-B095-21FC93F07D45" = 0.33333;
+m01 = 0.66667;
 };
 name = Medium;
 weightClass = 500;
@@ -1484,27 +1484,27 @@ weightClass = 700;
 kerningLTR = {
 m01 = {
 "aa-sinhala" = {
-"ga-sinhala" = -40;
+"ga-sinhala" = -28.056;
 };
 "ga-sinhala" = {
-"sha-sinhala" = 40;
+"sha-sinhala" = 28.056;
 };
 "ka-sinhala" = {
-"ga-sinhala" = 30;
+"ga-sinhala" = 21.042;
 };
 "na-sinhala" = {
-"ga-sinhala" = 30;
+"ga-sinhala" = 21.042;
 };
 "ta-sinhala" = {
-"ga-sinhala" = 30;
+"ga-sinhala" = 21.042;
 };
 };
 "E709769C-42F1-4D29-B095-21FC93F07D45" = {
 "aa-sinhala" = {
-"ga-sinhala" = -40;
+"ga-sinhala" = -28.056;
 };
 "ga-sinhala" = {
-"sha-sinhala" = 40;
+"sha-sinhala" = 28.056;
 };
 };
 };

@@ -8,7 +8,7 @@ shapes = (
 ref = "a-sinhala";
 },
 {
-pos = (810,0);
+pos = (568,0);
 ref = "aaeMatra-sinhala";
 }
 );
@@ -19,11 +19,11 @@ shapes = (
 ref = "a-sinhala";
 },
 {
-pos = (810,0);
+pos = (568,0);
 ref = "aaeMatra-sinhala";
 }
 );
-width = 1376;
+width = 965;
 },
 {
 layerId = "E709769C-42F1-4D29-B095-21FC93F07D45";
@@ -32,11 +32,11 @@ shapes = (
 ref = "a-sinhala";
 },
 {
-pos = (810,0);
+pos = (568,0);
 ref = "aaeMatra-sinhala";
 }
 );
-width = 1380;
+width = 968;
 }
 );
 unicode = 3464;
