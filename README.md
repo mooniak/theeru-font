@@ -155,6 +155,20 @@ You get the same data locally: `make test` also writes one small badge file per 
 - **Build fails looking for `comic-sinhala.glyphspackage`:** see the note under [Build](#build) above — point `sources/config.yaml` at `Theeru.glyphspackage`.
 - **Your edits don't show up in the font:** see [After editing the sources](#after-editing-the-sources).
 
+## Changelog
+
+### v1.001 (2026-12-03)
+
+- **Smaller at the same point size.** The outlines are scaled ×0.7014 so Theeru's body height matches the rest of the Mooniak catalogue (ink top of ප: 816 → 573 per 1000 units). Text set in v1.000 comes out smaller; raise the point size by about 1.4× to keep the old look.
+- ි and ී attach to the dotted circle ◌ (they used to float free when typed on their own).
+- Vertical metrics: the Windows ascent and descent now cover every glyph in the family, so nothing is clipped, and USE_TYPO_METRICS is on. Line spacing is unchanged.
+- The `.notdef` glyph is drawn as a box (it was blank).
+- Glyphs are in the Mooniak glyph order.
+
+### v1.000
+
+- First release.
+
 ## Contributing
 
 Bug reports, design feedback and pull requests are welcome in the [issue tracker](https://github.com/mooniak/theeru-font/issues). Before opening a pull request:
