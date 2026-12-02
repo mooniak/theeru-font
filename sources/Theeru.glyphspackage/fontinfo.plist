@@ -34,6 +34,10 @@ name = "Pa-Class";
 );
 customParameters = (
 {
+name = "Use Typo Metrics";
+value = 1;
+},
+{
 name = "Write DisplayStrings";
 value = 0;
 },
@@ -384,6 +388,14 @@ customParameters = (
 {
 name = "Master Icon Glyph Name";
 value = "a-sinhala";
+},
+{
+name = winAscent;
+value = 1070;
+},
+{
+name = winDescent;
+value = 407;
 }
 );
 guides = (
@@ -426,6 +438,14 @@ customParameters = (
 {
 name = "Master Icon Glyph Name";
 value = "a-sinhala";
+},
+{
+name = winAscent;
+value = 1070;
+},
+{
+name = winDescent;
+value = 407;
 }
 );
 iconName = Bold;
