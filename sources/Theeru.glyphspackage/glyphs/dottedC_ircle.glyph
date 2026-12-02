@@ -4,6 +4,10 @@ layers = (
 {
 anchors = (
 {
+name = iMatra;
+pos = (217,533);
+},
+{
 name = virama;
 pos = (419,533);
 }
@@ -481,6 +485,10 @@ width = 492;
 },
 {
 anchors = (
+{
+name = iMatra;
+pos = (181,561);
+},
 {
 name = virama;
 pos = (384,561);
