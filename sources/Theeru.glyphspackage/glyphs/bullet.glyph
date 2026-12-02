@@ -1,0 +1,80 @@
+{
+color = 3;
+glyphname = bullet;
+layers = (
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(217,370,o),
+(81,235,o),
+(162,155,cs,{
+"Letterink-NibData" = {
+AngleInDegrees = "360";
+};
+}),
+(242,74,o),
+(377,210,o),
+(297,290,cs,{
+"Letterink-NibData" = {
+AngleInDegrees = "360";
+};
+})
+);
+}
+);
+};
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(217,370,o),
+(81,235,o),
+(162,155,cs,{
+"Letterink-NibData" = {
+AngleInDegrees = "360";
+};
+}),
+(242,74,o),
+(377,210,o),
+(297,290,cs,{
+"Letterink-NibData" = {
+AngleInDegrees = "360";
+};
+})
+);
+}
+);
+width = 459;
+},
+{
+layerId = "E709769C-42F1-4D29-B095-21FC93F07D45";
+shapes = (
+{
+closed = 1;
+nodes = (
+(213,408,o),
+(43,238,o),
+(144,137,cs,{
+"Letterink-NibData" = {
+AngleInDegrees = "360";
+};
+}),
+(245,36,o),
+(415,206,o),
+(314,307,cs,{
+"Letterink-NibData" = {
+AngleInDegrees = "360";
+};
+})
+);
+}
+);
+width = 459;
+}
+);
+unicode = 8226;
+}

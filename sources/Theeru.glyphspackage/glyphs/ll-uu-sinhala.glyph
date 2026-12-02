@@ -1,0 +1,42 @@
+{
+glyphname = "ll-uu-sinhala";
+layers = (
+{
+background = {
+shapes = (
+{
+ref = "ll-u-sinhala";
+},
+{
+pos = (747,0);
+ref = "aaeMatra-sinhala";
+}
+);
+};
+layerId = m01;
+shapes = (
+{
+ref = "ll-u-sinhala";
+},
+{
+pos = (747,0);
+ref = "aaeMatra-sinhala";
+}
+);
+width = 1144;
+},
+{
+layerId = "E709769C-42F1-4D29-B095-21FC93F07D45";
+shapes = (
+{
+ref = "ll-u-sinhala";
+},
+{
+pos = (749,0);
+ref = "aaeMatra-sinhala";
+}
+);
+width = 1149;
+}
+);
+}

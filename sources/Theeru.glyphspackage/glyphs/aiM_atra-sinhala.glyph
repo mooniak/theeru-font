@@ -1,0 +1,46 @@
+{
+category = Mark;
+glyphname = "aiMatra-sinhala";
+layers = (
+{
+background = {
+shapes = (
+{
+ref = "eMatra-sinhala";
+},
+{
+pos = (513,0);
+ref = "eMatra-sinhala";
+}
+);
+};
+layerId = m01;
+shapes = (
+{
+ref = "eMatra-sinhala";
+},
+{
+pos = (513,0);
+ref = "eMatra-sinhala";
+}
+);
+width = 1026;
+},
+{
+layerId = "E709769C-42F1-4D29-B095-21FC93F07D45";
+shapes = (
+{
+ref = "eMatra-sinhala";
+},
+{
+pos = (513,0);
+ref = "eMatra-sinhala";
+}
+);
+width = 1026;
+}
+);
+script = sinhala;
+subCategory = Spacing;
+unicode = 3547;
+}

@@ -1,0 +1,46 @@
+{
+glyphname = semicolon;
+layers = (
+{
+background = {
+shapes = (
+{
+pos = (35,414);
+ref = period;
+},
+{
+pos = (-28,0);
+ref = comma;
+}
+);
+};
+layerId = m01;
+shapes = (
+{
+pos = (35,414);
+ref = period;
+},
+{
+pos = (-28,0);
+ref = comma;
+}
+);
+width = 354;
+},
+{
+layerId = "E709769C-42F1-4D29-B095-21FC93F07D45";
+shapes = (
+{
+pos = (35,414);
+ref = period;
+},
+{
+pos = (-28,0);
+ref = comma;
+}
+);
+width = 330;
+}
+);
+unicode = 59;
+}

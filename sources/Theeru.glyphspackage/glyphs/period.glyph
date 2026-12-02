@@ -1,0 +1,79 @@
+{
+glyphname = period;
+layers = (
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(151,145,o),
+(61,55,o),
+(114,2,cs,{
+"Letterink-NibData" = {
+AngleInDegrees = "360";
+};
+}),
+(168,-51,o),
+(257,39,o),
+(204,92,cs,{
+"Letterink-NibData" = {
+AngleInDegrees = "360";
+};
+})
+);
+}
+);
+};
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(151,145,o),
+(61,55,o),
+(114,2,cs,{
+"Letterink-NibData" = {
+AngleInDegrees = 360;
+};
+}),
+(168,-51,o),
+(257,39,o),
+(204,92,cs,{
+"Letterink-NibData" = {
+AngleInDegrees = 360;
+};
+})
+);
+}
+);
+width = 318;
+},
+{
+layerId = "E709769C-42F1-4D29-B095-21FC93F07D45";
+shapes = (
+{
+closed = 1;
+nodes = (
+(130,215,o),
+(5,90,o),
+(85,11,cs,{
+"Letterink-NibData" = {
+AngleInDegrees = 360;
+};
+}),
+(164,-69,o),
+(290,55,o),
+(210,135,cs,{
+"Letterink-NibData" = {
+AngleInDegrees = 360;
+};
+})
+);
+}
+);
+width = 295;
+}
+);
+unicode = 46;
+}

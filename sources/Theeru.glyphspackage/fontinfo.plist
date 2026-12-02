@@ -1,0 +1,2469 @@
+{
+.appVersion = "3532";
+.formatVersion = 3;
+axes = (
+{
+name = Weight;
+tag = wght;
+}
+);
+classes = (
+{
+code = "ja-sinhala 
+cha-sinhala 
+ra-sinhala
+";
+name = "Ja-Class";
+},
+{
+code = "tha-sinhala
+pha-sinhala
+ttha-sinhala
+ddha-sinhala";
+name = "Tha-Class";
+},
+{
+code = "pa-sinhala
+ssa-sinhala
+sa-sinhala
+gha-sinhala
+ya-sinhala
+fa-sinhala";
+name = "Pa-Class";
+}
+);
+customParameters = (
+{
+name = "Use Typo Metrics";
+value = 1;
+},
+{
+name = "Write DisplayStrings";
+value = 0;
+},
+{
+name = vendorID;
+value = MNIK;
+},
+{
+name = fsType;
+value = (
+);
+},
+{
+name = glyphOrder;
+value = (
+zero,
+one,
+two,
+three,
+four,
+five,
+six,
+seven,
+eight,
+nine,
+space,
+nbspace,
+zerowidthjoiner,
+.notdef,
+CR,
+NULL,
+period,
+comma,
+colon,
+semicolon,
+exclam,
+question,
+bullet,
+asterisk,
+numbersign,
+slash,
+backslash,
+hyphen,
+endash,
+emdash,
+underscore,
+parenleft,
+parenright,
+bracketleft,
+bracketright,
+quotedblleft,
+quotedblright,
+quoteleft,
+quoteright,
+guilsinglleft,
+guilsinglright,
+quotedbl,
+quotesingle,
+at,
+ampersand,
+copyright,
+trademark,
+degree,
+bar,
+brokenbar,
+dollar,
+plus,
+minus,
+divide,
+equal,
+greater,
+approxequal,
+asciitilde,
+asciicircum,
+percent,
+dottedCircle,
+mooniak,
+"a-sinhala",
+"aa-sinhala",
+"ae-sinhala",
+"aee-sinhala",
+"i-sinhala",
+"ii-sinhala",
+"u-sinhala",
+"uu-sinhala",
+"rVocalic-sinhala",
+"rrVocalic-sinhala",
+"lVocalic-sinhala",
+"llVocalic-sinhala",
+"e-sinhala",
+"ee-sinhala",
+"ai-sinhala",
+"o-sinhala",
+"oo-sinhala",
+"au-sinhala",
+"ka-sinhala",
+"kha-sinhala",
+"ga-sinhala",
+"gha-sinhala",
+"nga-sinhala",
+"nnga-sinhala",
+"ca-sinhala",
+"cha-sinhala",
+"ja-sinhala",
+"jha-sinhala",
+"nya-sinhala",
+"jnya-sinhala",
+"nyja-sinhala",
+"tta-sinhala",
+"ttha-sinhala",
+"dda-sinhala",
+"ddha-sinhala",
+"nna-sinhala",
+"nndda-sinhala",
+"ta-sinhala",
+"tha-sinhala",
+"da-sinhala",
+"dha-sinhala",
+"na-sinhala",
+"nda-sinhala",
+"pa-sinhala",
+"pha-sinhala",
+"ba-sinhala",
+"bha-sinhala",
+"ma-sinhala",
+"mba-sinhala",
+"ya-sinhala",
+"ra-sinhala",
+"rae-sinhala",
+"raee-sinhala",
+"la-sinhala",
+"va-sinhala",
+"sha-sinhala",
+"ssa-sinhala",
+"sa-sinhala",
+"ha-sinhala",
+"lla-sinhala",
+"fa-sinhala",
+"kunddaliya-sinhala",
+"virama-sinhala",
+"iMatra-sinhala",
+"iiMatra-sinhala",
+"uMatra-sinhala",
+"uuMatra-sinhala",
+"iMatra-sinhala._ja",
+"iiMatra-sinhala._ja",
+"iMatra-sinhala._pa",
+"iiMatra-sinhala._pa",
+"iMatra-sinhala._tha",
+"iiMatra-sinhala._tha",
+"aaMatra-virama-sinhala",
+"anusvaraya-sinhala",
+"visargaya-sinhala",
+"aaMatra-sinhala",
+"aeMatra-sinhala",
+"aaeMatra-sinhala",
+"rVocalicMatra-sinhala",
+"rrVocalicMatra-sinhala",
+"eMatra-sinhala",
+"aiMatra-sinhala",
+"lVocalicMatra-sinhala",
+"llVocalicMatra-sinhala",
+"eeMatra-sinhala",
+"oMatra-sinhala",
+"ooMatra-sinhala",
+"auMatra-sinhala",
+"rakar-sinhala",
+"b-i-sinhala",
+"b-ii-sinhala",
+"ba-virama-sinhala",
+"bh-u-sinhala",
+"bh-uu-sinhala",
+"c-i-sinhala",
+"c-ii-sinhala",
+"ca-virama-sinhala",
+"d-ra-sinhala",
+"d-u-sinhala",
+"d-uu-sinhala",
+"dd-i-sinhala",
+"dd-ii-sinhala",
+"dda-virama-sinhala",
+"dh-i-sinhala",
+"dh-ii-sinhala",
+"dha-virama-sinhala",
+"g-u-sinhala",
+"g-uu-sinhala",
+"jh-i-sinhala",
+"jh-ii-sinhala",
+"jha-virama-sinhala",
+"k-u-sinhala",
+"k-uu-sinhala",
+"kh-i-sinhala",
+"kh-ii-sinhala",
+"kha-virama-sinhala",
+"l-u-sinhala",
+"l-uu-sinhala",
+"ll-u-sinhala",
+"ll-uu-sinhala",
+"m-i-sinhala",
+"m-ii-sinhala",
+"ma-virama-sinhala",
+"mb-i-sinhala",
+"mb-ii-sinhala",
+"mba-virama-sinhala",
+"nd-u-sinhala",
+"nd-uu-sinhala",
+"ng-i-sinhala",
+"ng-ii-sinhala",
+"nga-virama-sinhala",
+"nndd-i-sinhala",
+"nndd-ii-sinhala",
+"nndda-virama-sinhala",
+"nng-u-sinhala",
+"nng-uu-sinhala",
+"r-u-sinhala",
+"r-uu-sinhala",
+"sh-u-sinhala",
+"sh-uu-sinhala",
+"t-u-sinhala",
+"t-uu-sinhala",
+"tt-i-sinhala",
+"tt-ii-sinhala",
+"tta-virama-sinhala",
+"v-i-sinhala",
+"v-ii-sinhala",
+"va-virama-sinhala",
+"yansa-sinhala"
+);
+}
+);
+date = "2024-07-24 10:41:21 +0000";
+familyName = Theeru;
+featurePrefixes = (
+{
+code = "languagesystem DFLT dflt;
+languagesystem sinh dflt;";
+name = Languagesystems;
+}
+);
+features = (
+{
+code = "sub virama-sinhala zerowidthjoiner ra-sinhala by rakar-sinhala;
+sub virama-sinhala zerowidthjoiner ya-sinhala by yansa-sinhala;";
+tag = vatu;
+},
+{
+code = "#uMatra
+sub ka-sinhala uMatra-sinhala by k-u-sinhala;
+sub ga-sinhala uMatra-sinhala by g-u-sinhala;
+sub nnga-sinhala uMatra-sinhala by nng-u-sinhala;
+#sub nya-sinhala uMatra-sinhala by ny-u-sinhala;
+#sub jnya-sinhala uMatra-sinhala by jny-u-sinhala;
+sub ta-sinhala uMatra-sinhala by t-u-sinhala;
+sub da-sinhala uMatra-sinhala by d-u-sinhala;
+sub nda-sinhala uMatra-sinhala by nd-u-sinhala;
+sub bha-sinhala uMatra-sinhala by bh-u-sinhala;
+sub ra-sinhala uMatra-sinhala by r-u-sinhala;
+sub la-sinhala uMatra-sinhala by l-u-sinhala;
+sub sha-sinhala uMatra-sinhala by sh-u-sinhala;
+
+#uuMatra
+sub ka-sinhala uuMatra-sinhala by k-uu-sinhala;
+sub ga-sinhala uuMatra-sinhala by g-uu-sinhala;
+sub nnga-sinhala uuMatra-sinhala by nng-uu-sinhala;
+#sub nya-sinhala uuMatra-sinhala by ny-uu-sinhala;
+#sub jnya-sinhala uuMatra-sinhala by jny-uu-sinhala;
+sub ta-sinhala uuMatra-sinhala by t-uu-sinhala;
+sub da-sinhala uuMatra-sinhala by d-uu-sinhala;
+sub nda-sinhala uuMatra-sinhala by nd-uu-sinhala;
+sub bha-sinhala uuMatra-sinhala by bh-uu-sinhala;
+sub ra-sinhala uuMatra-sinhala by r-uu-sinhala;
+sub la-sinhala uuMatra-sinhala by l-uu-sinhala;
+sub sha-sinhala uuMatra-sinhala by sh-uu-sinhala;
+";
+tag = blws;
+},
+{
+code = "sub @Ja-Class iMatra-sinhala' by iMatra-sinhala._ja;
+sub @Ja-Class iiMatra-sinhala' by iiMatra-sinhala._ja;
+
+sub @Tha-Class iMatra-sinhala' by iMatra-sinhala._tha;
+sub @Tha-Class iiMatra-sinhala' by iiMatra-sinhala._tha;
+
+sub @Pa-Class iMatra-sinhala' by iMatra-sinhala._pa;
+sub @Pa-Class iiMatra-sinhala' by iiMatra-sinhala._pa;
+
+#Virama Orthographic Ligatures
+sub kha-sinhala virama-sinhala by kha-virama-sinhala;
+sub nga-sinhala virama-sinhala by nga-virama-sinhala;
+sub ca-sinhala virama-sinhala by ca-virama-sinhala;
+sub jha-sinhala virama-sinhala by jha-virama-sinhala;
+sub tta-sinhala virama-sinhala by tta-virama-sinhala;
+sub dda-sinhala virama-sinhala by dda-virama-sinhala;
+sub nndda-sinhala virama-sinhala by nndda-virama-sinhala;
+sub dha-sinhala virama-sinhala by dha-virama-sinhala;
+sub ba-sinhala virama-sinhala by ba-virama-sinhala;
+sub ma-sinhala virama-sinhala by ma-virama-sinhala;
+sub mba-sinhala virama-sinhala by mba-virama-sinhala;
+sub va-sinhala virama-sinhala by va-virama-sinhala;
+
+#iMatra Orthographic Ligatures
+sub kha-sinhala iMatra-sinhala by kh-i-sinhala;
+sub nga-sinhala iMatra-sinhala by ng-i-sinhala;
+sub ca-sinhala iMatra-sinhala by c-i-sinhala;
+sub jha-sinhala iMatra-sinhala by jh-i-sinhala;
+sub tta-sinhala iMatra-sinhala by tt-i-sinhala;
+sub dda-sinhala iMatra-sinhala by dd-i-sinhala;
+sub nndda-sinhala iMatra-sinhala by nndd-i-sinhala;
+sub dha-sinhala iMatra-sinhala by dh-i-sinhala;
+sub ba-sinhala iMatra-sinhala by b-i-sinhala;
+sub ma-sinhala iMatra-sinhala by m-i-sinhala;
+sub mba-sinhala iMatra-sinhala by mb-i-sinhala;
+sub va-sinhala iMatra-sinhala by v-i-sinhala;
+
+#iiMatra Orthographic Ligatures
+sub kha-sinhala iiMatra-sinhala by kh-ii-sinhala;
+sub nga-sinhala iiMatra-sinhala by ng-ii-sinhala;
+sub ca-sinhala iiMatra-sinhala by c-ii-sinhala;
+sub jha-sinhala iiMatra-sinhala by jh-ii-sinhala;
+sub tta-sinhala iiMatra-sinhala by tt-ii-sinhala;
+sub dda-sinhala iiMatra-sinhala by dd-ii-sinhala;
+sub nndda-sinhala iiMatra-sinhala by nndd-ii-sinhala;
+sub dha-sinhala iiMatra-sinhala by dh-ii-sinhala;
+sub ba-sinhala iiMatra-sinhala by b-ii-sinhala;
+sub ma-sinhala iiMatra-sinhala by m-ii-sinhala;
+sub mba-sinhala iiMatra-sinhala by mb-ii-sinhala;
+sub va-sinhala iiMatra-sinhala by v-ii-sinhala;
+";
+tag = abvs;
+},
+{
+code = "sub ra-sinhala aeMatra-sinhala by rae-sinhala;
+sub ra-sinhala aaeMatra-sinhala by raee-sinhala;
+
+sub lla-sinhala uMatra-sinhala by ll-u-sinhala;
+sub lla-sinhala uuMatra-sinhala by ll-uu-sinhala;
+
+sub da-sinhala rakar-sinhala by d-ra-sinhala;";
+tag = psts;
+}
+);
+fontMaster = (
+{
+axesValues = (
+400
+);
+customParameters = (
+{
+name = "Master Icon Glyph Name";
+value = "a-sinhala";
+},
+{
+name = winAscent;
+value = 1070;
+},
+{
+name = winDescent;
+value = 407;
+}
+);
+guides = (
+{
+pos = (0,625);
+}
+);
+id = m01;
+metricValues = (
+{
+over = 11;
+pos = 1066;
+},
+{
+over = -11;
+},
+{
+over = -11;
+pos = -379;
+},
+{
+pos = 533;
+},
+{
+}
+);
+name = Regular;
+userData = {
+"Letterink-NibData" = {
+MainAxisWidth = 63.126;
+MinorAxisWidth = 84.168;
+};
+};
+},
+{
+axesValues = (
+700
+);
+customParameters = (
+{
+name = "Master Icon Glyph Name";
+value = "a-sinhala";
+},
+{
+name = winAscent;
+value = 1070;
+},
+{
+name = winDescent;
+value = 407;
+}
+);
+iconName = Bold;
+id = "E709769C-42F1-4D29-B095-21FC93F07D45";
+metricValues = (
+{
+over = 11;
+pos = 1066;
+},
+{
+over = -11;
+},
+{
+over = -11;
+pos = -407;
+},
+{
+over = 11;
+pos = 561;
+},
+{
+}
+);
+name = Bold;
+userData = {
+"Letterink-NibData" = {
+MainAxisWidth = 98.196;
+MinorAxisWidth = 126.252;
+};
+};
+}
+);
+instances = (
+{
+axesValues = (
+400
+);
+instanceInterpolations = {
+m01 = 1;
+};
+name = Regular;
+},
+{
+axesValues = (
+500
+);
+instanceInterpolations = {
+"E709769C-42F1-4D29-B095-21FC93F07D45" = 0.33333;
+m01 = 0.66667;
+};
+name = Medium;
+weightClass = 500;
+},
+{
+axesValues = (
+700
+);
+instanceInterpolations = {
+"E709769C-42F1-4D29-B095-21FC93F07D45" = 1;
+};
+name = Bold;
+weightClass = 700;
+}
+);
+kerningLTR = {
+m01 = {
+"aa-sinhala" = {
+"ga-sinhala" = -28.056;
+};
+"ga-sinhala" = {
+"sha-sinhala" = 28.056;
+};
+"ka-sinhala" = {
+"ga-sinhala" = 21.042;
+};
+"na-sinhala" = {
+"ga-sinhala" = 21.042;
+};
+"ta-sinhala" = {
+"ga-sinhala" = 21.042;
+};
+};
+"E709769C-42F1-4D29-B095-21FC93F07D45" = {
+"aa-sinhala" = {
+"ga-sinhala" = -28.056;
+};
+"ga-sinhala" = {
+"sha-sinhala" = 28.056;
+};
+};
+};
+metrics = (
+{
+type = ascender;
+},
+{
+type = baseline;
+},
+{
+type = descender;
+},
+{
+type = "x-height";
+},
+{
+type = "italic angle";
+}
+);
+properties = (
+{
+key = copyrights;
+values = (
+{
+language = dflt;
+value = "Copyright 2026 The Theeru Project Authors (https://github.com/mooniak/theeru-font)";
+}
+);
+},
+{
+key = descriptions;
+values = (
+{
+language = dflt;
+value = "Theeru is an open-source display font family for comics and graphic storytelling from Mooniak, initiated with support from comic artist Sachi Ediriweera. The font currently covers Sinhala only, designed by Kosala Senevirathne; Mooniak and Sachi plan to extend it to support other languages of the South Asian region.";
+}
+);
+},
+{
+key = designers;
+values = (
+{
+language = dflt;
+value = "Kosala Senevirathne (Mooniak)";
+}
+);
+},
+{
+key = designerURL;
+value = "http://www.mooniak.com/";
+},
+{
+key = licenses;
+values = (
+{
+language = dflt;
+value = "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org";
+}
+);
+},
+{
+key = licenseURL;
+value = "https://openfontlicense.org";
+},
+{
+key = manufacturers;
+values = (
+{
+language = dflt;
+value = Mooniak;
+}
+);
+},
+{
+key = manufacturerURL;
+value = "https://mooniak.com";
+}
+);
+unitsPerEm = 1000;
+userData = {
+"Letterink-ComputationAllowed" = YES_BY_DEFAULT;
+"Letterink-FileVersion" = 9;
+"Letterink-MinimumCompatibleMarketingVersion" = "1.0.12 (2021-11-02)";
+"Letterink-StrokeType" = Brush;
+backdropGlyphLib = {
+AE = (
+(
+A,
+1,
+0
+),
+(
+E,
+1,
+0
+),
+(
+OE,
+1,
+0
+)
+);
+B = (
+(
+D,
+1,
+0
+),
+(
+E,
+1,
+0
+),
+(
+H,
+0,
+0
+),
+(
+P,
+1,
+0
+),
+(
+R,
+0,
+0
+),
+(
+Germandbls,
+0,
+0
+),
+(
+germandbls,
+0,
+0
+),
+(
+three,
+0,
+0
+),
+(
+eight,
+0,
+0
+)
+);
+C = (
+(
+D,
+0,
+0
+),
+(
+G,
+1,
+0
+),
+(
+O,
+1,
+0
+),
+(
+Q,
+0,
+0
+)
+);
+D = (
+(
+B,
+0,
+0
+),
+(
+C,
+0,
+0
+),
+(
+E,
+0,
+0
+),
+(
+G,
+0,
+0
+),
+(
+O,
+1,
+0
+),
+(
+Q,
+0,
+0
+)
+);
+E = (
+(
+B,
+1,
+0
+),
+(
+D,
+0,
+0
+),
+(
+F,
+1,
+0
+),
+(
+H,
+0,
+0
+)
+);
+Eng = (
+(
+N,
+1,
+0
+),
+(
+j,
+1,
+0
+)
+);
+F = (
+(
+E,
+1,
+0
+),
+(
+H,
+0,
+0
+)
+);
+G = (
+(
+A,
+0,
+0
+),
+(
+C,
+0,
+0
+),
+(
+D,
+0,
+0
+),
+(
+H,
+0,
+0
+),
+(
+O,
+1,
+0
+),
+(
+Q,
+0,
+0
+),
+(
+x,
+0,
+0
+)
+);
+Germandbls = (
+(
+B,
+1,
+0
+),
+(
+S,
+1,
+0
+),
+(
+T,
+0,
+0
+),
+(
+germandbls,
+0,
+0
+)
+);
+H = (
+(
+B,
+0,
+0
+),
+(
+D,
+0,
+0
+),
+(
+E,
+0,
+0
+),
+(
+F,
+0,
+0
+),
+(
+I,
+0,
+0
+),
+(
+J,
+0,
+0
+),
+(
+K,
+0,
+0
+),
+(
+L,
+0,
+0
+),
+(
+M,
+0,
+0
+),
+(
+N,
+1,
+0
+),
+(
+P,
+0,
+0
+),
+(
+R,
+0,
+0
+),
+(
+U,
+1,
+0
+)
+);
+I = (
+(
+B,
+0,
+0
+),
+(
+D,
+0,
+0
+),
+(
+E,
+0,
+0
+),
+(
+F,
+0,
+0
+),
+(
+H,
+0,
+0
+),
+(
+J,
+0,
+0
+),
+(
+K,
+0,
+0
+),
+(
+L,
+0,
+0
+),
+(
+M,
+0,
+0
+),
+(
+N,
+0,
+0
+),
+(
+P,
+0,
+0
+),
+(
+R,
+0,
+0
+),
+(
+T,
+1,
+0
+),
+(
+U,
+0,
+0
+),
+(
+Y,
+1,
+0
+),
+(
+i,
+0,
+0
+),
+(
+l,
+1,
+0
+),
+(
+one,
+1,
+0
+)
+);
+IJ = (
+(
+I,
+0,
+0
+),
+(
+J,
+1,
+0
+),
+(
+U,
+1,
+0
+)
+);
+J = (
+(
+I,
+1,
+0
+),
+(
+U,
+0,
+0
+)
+);
+K = (
+(
+B,
+0,
+0
+),
+(
+H,
+0,
+0
+),
+(
+I,
+1,
+0
+),
+(
+R,
+0,
+0
+),
+(
+X,
+0,
+0
+),
+(
+Y,
+0,
+0
+)
+);
+L = (
+(
+E,
+0,
+0
+),
+(
+H,
+0,
+0
+),
+(
+I,
+1,
+0
+)
+);
+M = (
+(
+H,
+1,
+0
+),
+(
+I,
+0,
+0
+),
+(
+O,
+0,
+0
+),
+(
+N,
+0,
+0
+),
+(
+V,
+0,
+0
+),
+(
+W,
+0,
+0
+)
+);
+N = (
+(
+H,
+1,
+0
+),
+(
+I,
+0,
+0
+),
+(
+M,
+0,
+0
+),
+(
+U,
+1,
+0
+)
+);
+O = (
+(
+C,
+1,
+0
+),
+(
+D,
+0,
+0
+),
+(
+G,
+1,
+0
+),
+(
+Q,
+1,
+0
+),
+(
+zero,
+1,
+0
+)
+);
+OE = (
+(
+E,
+1,
+0
+),
+(
+O,
+1,
+0
+),
+(
+OE,
+1,
+0
+)
+);
+Oslash = (
+(
+O,
+1,
+0
+),
+(
+Q,
+0,
+0
+)
+);
+P = (
+(
+B,
+1,
+0
+),
+(
+F,
+1,
+0
+),
+(
+R,
+1,
+0
+)
+);
+Q = (
+(
+C,
+0,
+0
+),
+(
+D,
+0,
+0
+),
+(
+G,
+0,
+0
+),
+(
+O,
+1,
+0
+),
+(
+R,
+0,
+0
+)
+);
+R = (
+(
+B,
+0,
+0
+),
+(
+F,
+0,
+0
+),
+(
+P,
+1,
+0
+),
+(
+Q,
+0,
+0
+),
+(
+X,
+0,
+0
+)
+);
+T = (
+(
+H,
+0,
+0
+),
+(
+I,
+1,
+0
+),
+(
+Y,
+1,
+0
+)
+);
+Thorn = (
+(
+D,
+0,
+0
+),
+(
+H,
+0,
+0
+),
+(
+I,
+0,
+0
+),
+(
+P,
+1,
+0
+)
+);
+U = (
+(
+H,
+0,
+0
+),
+(
+N,
+1,
+0
+),
+(
+O,
+0,
+0
+),
+(
+V,
+0,
+0
+)
+);
+V = (
+(
+U,
+1,
+0
+),
+(
+W,
+0,
+0
+),
+(
+X,
+0,
+0
+),
+(
+Y,
+1,
+0
+)
+);
+W = (
+(
+M,
+0,
+0
+),
+(
+V,
+0,
+0
+)
+);
+X = (
+(
+K,
+0,
+0
+),
+(
+N,
+0,
+0
+),
+(
+R,
+0,
+0
+),
+(
+V,
+0,
+0
+),
+(
+Y,
+1,
+0
+),
+(
+Z,
+1,
+0
+)
+);
+Y = (
+(
+I,
+0,
+0
+),
+(
+T,
+1,
+0
+),
+(
+U,
+0,
+0
+),
+(
+V,
+1,
+0
+),
+(
+W,
+0,
+0
+),
+(
+X,
+0,
+0
+)
+);
+Z = (
+(
+L,
+0,
+0
+),
+(
+T,
+0,
+0
+),
+(
+X,
+0,
+0
+)
+);
+ae = (
+(
+a,
+1,
+0
+),
+(
+e,
+1,
+0
+),
+(
+o,
+0,
+0
+),
+(
+oe,
+1,
+0
+)
+);
+ampersand = (
+(
+E,
+0,
+0
+),
+(
+t,
+0,
+0
+)
+);
+at = (
+(
+a,
+1,
+0
+)
+);
+b = (
+(
+c,
+0,
+0
+),
+(
+e,
+0,
+0
+),
+(
+h,
+1,
+0
+),
+(
+k,
+0,
+0
+),
+(
+l,
+0,
+0
+),
+(
+o,
+1,
+0
+),
+(
+p,
+1,
+0
+)
+);
+c = (
+(
+b,
+0,
+0
+),
+(
+d,
+0,
+0
+),
+(
+e,
+1,
+0
+),
+(
+g,
+0,
+0
+),
+(
+o,
+1,
+0
+),
+(
+p,
+0,
+0
+),
+(
+q,
+0,
+0
+)
+);
+cent = (
+(
+c,
+1,
+0
+)
+);
+d = (
+(
+c,
+0,
+0
+),
+(
+eth,
+0,
+0
+),
+(
+e,
+0,
+0
+),
+(
+l,
+0,
+0
+),
+(
+o,
+1,
+0
+),
+(
+q,
+1,
+0
+)
+);
+dollar = (
+(
+S,
+1,
+0
+)
+);
+e = (
+(
+b,
+0,
+0
+),
+(
+c,
+1,
+0
+),
+(
+d,
+0,
+0
+),
+(
+g,
+0,
+0
+),
+(
+o,
+1,
+0
+),
+(
+p,
+0,
+0
+),
+(
+q,
+0,
+0
+)
+);
+eight = (
+(
+B,
+0,
+0
+),
+(
+zero,
+1,
+0
+),
+(
+three,
+1,
+0
+),
+(
+six,
+0,
+0
+),
+(
+nine,
+0,
+0
+)
+);
+eng = (
+(
+j,
+1,
+0
+),
+(
+m,
+0,
+0
+),
+(
+n,
+1,
+0
+)
+);
+estimated = (
+(
+e,
+0,
+0
+)
+);
+eth = (
+(
+d,
+1,
+0
+),
+(
+o,
+1,
+0
+)
+);
+euro = (
+(
+C,
+1,
+0
+)
+);
+exclam = (
+(
+I,
+1,
+0
+),
+(
+T,
+0,
+0
+),
+(
+one,
+0,
+0
+),
+(
+period,
+1,
+0
+),
+(
+question,
+1,
+0
+)
+);
+f = (
+(
+l,
+0,
+0
+),
+(
+longs,
+0,
+0
+),
+(
+germandbls,
+0,
+0
+),
+(
+t,
+1,
+0
+)
+);
+five = (
+(
+six,
+1,
+0
+)
+);
+florin = (
+(
+f,
+1,
+0
+)
+);
+franc = (
+(
+F,
+1,
+0
+)
+);
+g = (
+(
+c,
+0,
+0
+),
+(
+e,
+0,
+0
+),
+(
+o,
+1,
+0
+),
+(
+q,
+0,
+0
+)
+);
+germandbls = (
+(
+B,
+1,
+0
+),
+(
+b,
+0,
+0
+),
+(
+f,
+1,
+0
+),
+(
+s,
+1,
+0
+),
+(
+longs,
+1,
+0
+)
+);
+h = (
+(
+b,
+1,
+0
+),
+(
+k,
+0,
+0
+),
+(
+l,
+0,
+0
+),
+(
+m,
+0,
+0
+),
+(
+n,
+1,
+0
+),
+(
+r,
+0,
+0
+)
+);
+i = (
+(
+I,
+0,
+0
+),
+(
+j,
+1,
+0
+),
+(
+l,
+1,
+0
+),
+(
+n,
+0,
+0
+)
+);
+idotless = (
+(
+I,
+0,
+0
+),
+(
+i,
+0,
+0
+),
+(
+j,
+0,
+0
+),
+(
+uni0237,
+0,
+0
+),
+(
+l,
+1,
+0
+),
+(
+n,
+0,
+0
+)
+);
+j = (
+(
+i,
+1,
+0
+),
+(
+l,
+0,
+0
+),
+(
+n,
+0,
+0
+)
+);
+k = (
+(
+b,
+1,
+0
+),
+(
+h,
+0,
+0
+),
+(
+l,
+0,
+0
+),
+(
+x,
+1,
+0
+)
+);
+l = (
+(
+I,
+1,
+0
+),
+(
+b,
+0,
+0
+),
+(
+h,
+0,
+0
+),
+(
+k,
+0,
+0
+),
+(
+i,
+0,
+0
+),
+(
+one,
+1,
+0
+)
+);
+longs = (
+(
+f,
+1,
+0
+),
+(
+l,
+0,
+0
+),
+(
+germandbls,
+0,
+0
+)
+);
+m = (
+(
+h,
+0,
+0
+),
+(
+n,
+1,
+0
+),
+(
+r,
+0,
+0
+),
+(
+w,
+0,
+0
+)
+);
+mu = (
+(
+u,
+1,
+0
+)
+);
+n = (
+(
+h,
+0,
+0
+),
+(
+m,
+0,
+0
+),
+(
+r,
+0,
+0
+),
+(
+u,
+1,
+0
+),
+(
+v,
+0,
+0
+)
+);
+nine = (
+(
+zero,
+1,
+0
+),
+(
+six,
+1,
+0
+),
+(
+eight,
+1,
+0
+)
+);
+o = (
+(
+b,
+0,
+0
+),
+(
+c,
+1,
+0
+),
+(
+d,
+0,
+0
+),
+(
+eth,
+0,
+0
+),
+(
+e,
+1,
+0
+),
+(
+g,
+0,
+0
+),
+(
+p,
+0,
+0
+),
+(
+q,
+0,
+0
+)
+);
+oe = (
+(
+ae,
+1,
+0
+),
+(
+e,
+1,
+0
+),
+(
+o,
+1,
+0
+)
+);
+one = (
+(
+I,
+1,
+0
+),
+(
+l,
+1,
+0
+)
+);
+oslash = (
+(
+o,
+1,
+0
+)
+);
+p = (
+(
+b,
+1,
+0
+),
+(
+c,
+0,
+0
+),
+(
+e,
+0,
+0
+),
+(
+n,
+0,
+0
+),
+(
+o,
+1,
+0
+)
+);
+product = (
+(
+H,
+1,
+0
+)
+);
+q = (
+(
+d,
+1,
+0
+),
+(
+c,
+0,
+0
+),
+(
+e,
+0,
+0
+),
+(
+g,
+0,
+0
+),
+(
+o,
+1,
+0
+)
+);
+question = (
+(
+two,
+1,
+0
+),
+(
+period,
+1,
+0
+),
+(
+exclam,
+1,
+0
+)
+);
+r = (
+(
+h,
+0,
+0
+),
+(
+m,
+0,
+0
+),
+(
+n,
+1,
+0
+)
+);
+seven = (
+(
+T,
+0,
+0
+)
+);
+"sha-sinhala" = (
+(
+"ga-sinhala",
+1,
+0
+)
+);
+six = (
+(
+zero,
+1,
+0
+),
+(
+five,
+1,
+0
+),
+(
+eight,
+1,
+0
+),
+(
+nine,
+0,
+0
+)
+);
+t = (
+(
+f,
+1,
+0
+),
+(
+l,
+0,
+0
+)
+);
+thorn = (
+(
+b,
+1,
+0
+),
+(
+h,
+1,
+0
+),
+(
+p,
+1,
+0
+)
+);
+three = (
+(
+B,
+0,
+0
+),
+(
+eight,
+1,
+0
+)
+);
+two = (
+(
+question,
+1,
+0
+)
+);
+u = (
+(
+n,
+1,
+0
+),
+(
+v,
+0,
+0
+)
+);
+uni0237 = (
+(
+i,
+0,
+0
+),
+(
+idotless,
+1,
+0
+),
+(
+l,
+0,
+0
+),
+(
+n,
+0,
+0
+)
+);
+uni20B9 = (
+(
+R,
+1,
+0
+)
+);
+uni20BD = (
+(
+P,
+1,
+0
+)
+);
+uni20BF = (
+(
+B,
+1,
+0
+)
+);
+v = (
+(
+n,
+0,
+0
+),
+(
+w,
+0,
+0
+),
+(
+x,
+0,
+0
+),
+(
+y,
+1,
+0
+)
+);
+w = (
+(
+v,
+0,
+0
+),
+(
+m,
+0,
+0
+)
+);
+x = (
+(
+k,
+1,
+0
+),
+(
+v,
+0,
+0
+),
+(
+z,
+0,
+0
+)
+);
+y = (
+(
+v,
+1,
+0
+)
+);
+yen = (
+(
+Y,
+1,
+0
+)
+);
+z = (
+(
+x,
+0,
+0
+)
+);
+zero = (
+(
+O,
+1,
+0
+)
+);
+};
+};
+versionMajor = 1;
+versionMinor = 1;
+}

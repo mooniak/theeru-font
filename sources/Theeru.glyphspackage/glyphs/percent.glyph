@@ -1,0 +1,210 @@
+{
+color = 3;
+glyphname = percent;
+layers = (
+{
+background = {
+shapes = (
+{
+closed = 0;
+nodes = (
+(412,587,l,{
+"Letterink-NibData" = {
+AngleInDegrees = "360";
+};
+}),
+(126,-36,l,{
+"Letterink-NibData" = {
+AngleInDegrees = "360";
+};
+})
+);
+},
+{
+closed = 1;
+nodes = (
+(240,580,o),
+(218,453,cs,{
+"Letterink-NibData" = {
+MainAxisWidth = "-14.028";
+MinorAxisWidth = "-14.028";
+ValidForParentMainAxisWidth = "63.126";
+ValidForParentMinorAxisWidth = "84.168";
+};
+}),
+(203,362,o),
+(81,337,o),
+(81,422,cs,{
+"Letterink-NibData" = {
+MainAxisWidth = "-14.028";
+MinorAxisWidth = "-14.028";
+ValidForParentMainAxisWidth = "63.126";
+ValidForParentMinorAxisWidth = "84.168";
+};
+}),
+(81,553,o)
+);
+},
+{
+closed = 1;
+nodes = (
+(502,259,o),
+(480,132,cs,{
+"Letterink-NibData" = {
+MainAxisWidth = "-14.028";
+MinorAxisWidth = "-14.028";
+ValidForParentMainAxisWidth = "63.126";
+ValidForParentMinorAxisWidth = "84.168";
+};
+}),
+(465,41,o),
+(343,16,o),
+(343,100,cs,{
+"Letterink-NibData" = {
+MainAxisWidth = "-14.028";
+MinorAxisWidth = "-14.028";
+ValidForParentMainAxisWidth = "63.126";
+ValidForParentMinorAxisWidth = "84.168";
+};
+}),
+(343,231,o)
+);
+}
+);
+};
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(464,602,o),
+(396,649,o),
+(378,610,cs),
+(282,402,o),
+(187,195,o),
+(91,-13,cs),
+(74,-50,o),
+(142,-98,o),
+(160,-59,cs),
+(256,149,o),
+(351,356,o),
+(447,564,cs)
+);
+},
+{
+closed = 1;
+nodes = (
+(172,370,o),
+(111,408,o),
+(111,411,cs),
+(111,513,o),
+(201,542,o),
+(188,468,cs)
+);
+},
+{
+closed = 1;
+nodes = (
+(279,619,o),
+(50,592,o),
+(50,432,cs),
+(50,267,o),
+(234,354,o),
+(248,438,cs)
+);
+},
+{
+closed = 1;
+nodes = (
+(434,49,o),
+(373,86,o),
+(373,90,cs),
+(373,192,o),
+(463,220,o),
+(451,147,cs)
+);
+},
+{
+closed = 1;
+nodes = (
+(541,297,o),
+(313,271,o),
+(313,111,cs),
+(313,-54,o),
+(496,33,o),
+(510,117,cs)
+);
+}
+);
+width = 552;
+},
+{
+layerId = "E709769C-42F1-4D29-B095-21FC93F07D45";
+shapes = (
+{
+closed = 1;
+nodes = (
+(532,613,o),
+(427,681,o),
+(400,620,cs),
+(305,405,o),
+(209,190,o),
+(113,-24,cs),
+(87,-83,o),
+(192,-150,o),
+(219,-89,cs),
+(315,125,o),
+(410,340,o),
+(506,555,cs)
+);
+},
+{
+closed = 1;
+nodes = (
+(167,374,o),
+(121,375,o),
+(121,377,cs),
+(121,476,o),
+(191,516,o),
+(181,459,cs)
+);
+},
+{
+closed = 1;
+nodes = (
+(292,607,o),
+(43,583,o),
+(43,424,cs),
+(43,211,o),
+(248,343,o),
+(258,405,cs)
+);
+},
+{
+closed = 1;
+nodes = (
+(494,46,o),
+(448,47,o),
+(448,49,cs),
+(448,147,o),
+(518,187,o),
+(509,130,cs)
+);
+},
+{
+closed = 1;
+nodes = (
+(620,279,o),
+(371,254,o),
+(371,95,cs),
+(371,-118,o),
+(575,15,o),
+(586,77,cs)
+);
+}
+);
+width = 627;
+}
+);
+unicode = 37;
+}

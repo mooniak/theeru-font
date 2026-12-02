@@ -1,0 +1,94 @@
+{
+category = Mark;
+color = 9;
+glyphname = "iMatra-sinhala._ja";
+layers = (
+{
+anchors = (
+{
+name = _iMatra;
+pos = (47,533);
+}
+);
+background = {
+anchors = (
+{
+name = _iMatra;
+pos = (47,533);
+}
+);
+shapes = (
+{
+closed = 0;
+nodes = (
+(47,602,l,{
+"Letterink-NibData" = {
+AngleInDegrees = "0";
+};
+}),
+(-38,828,o),
+(114,1021,o),
+(287,898,c,{
+"Letterink-NibData" = {
+AngleInDegrees = "0";
+};
+})
+);
+}
+);
+};
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(30,551,o),
+(100,557,o),
+(81,606,cs),
+(4,812,o),
+(139,964,o),
+(272,870,cs),
+(315,839,o),
+(347,895,o),
+(302,927,cs),
+(90,1077,o),
+(-80,844,o),
+(13,598,cs)
+);
+}
+);
+width = 574;
+},
+{
+anchors = (
+{
+name = _iMatra;
+pos = (47,561);
+}
+);
+layerId = "E709769C-42F1-4D29-B095-21FC93F07D45";
+shapes = (
+{
+closed = 1;
+nodes = (
+(21,523,o),
+(127,535,o),
+(99,610,cs),
+(21,818,o),
+(167,922,o),
+(262,855,cs),
+(327,809,o),
+(379,894,o),
+(312,942,cs),
+(61,1119,o),
+(-97,838,o),
+(-5,594,cs)
+);
+}
+);
+width = 574;
+}
+);
+script = sinhala;
+subCategory = Nonspacing;
+}

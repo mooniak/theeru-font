@@ -1,0 +1,113 @@
+{
+category = Mark;
+glyphname = "aaMatra-sinhala";
+layers = (
+{
+anchors = (
+{
+name = virama;
+pos = (202,533);
+}
+);
+background = {
+anchors = (
+{
+name = virama;
+pos = (202,533);
+}
+);
+shapes = (
+{
+closed = 0;
+nodes = (
+(58,415,l,{
+"Letterink-NibData" = {
+AngleInDegrees = "360";
+};
+}),
+(133,505,o),
+(340,525,o),
+(257,278,cs,{
+"Letterink-NibData" = {
+AngleInDegrees = "0";
+};
+}),
+(231,200,o),
+(130,81,o),
+(39,25,cs,{
+"Letterink-NibData" = {
+AngleInDegrees = "359.99999";
+};
+})
+);
+}
+);
+};
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(1,411,o),
+(63,355,o),
+(89,386,cs),
+(163,475,o),
+(285,488,o),
+(222,298,cs),
+(199,231,o),
+(97,110,o),
+(13,58,cs),
+(-22,36,o),
+(29,-31,o),
+(64,-9,cs),
+(163,53,o),
+(263,169,o),
+(293,258,cs),
+(395,562,o),
+(103,535,o),
+(27,443,cs)
+);
+}
+);
+width = 358;
+},
+{
+anchors = (
+{
+name = virama;
+pos = (195,561);
+}
+);
+layerId = "E709769C-42F1-4D29-B095-21FC93F07D45";
+shapes = (
+{
+closed = 1;
+nodes = (
+(-29,407,o),
+(65,323,o),
+(105,372,cs),
+(174,456,o),
+(258,470,o),
+(203,307,cs),
+(183,245,o),
+(83,126,o),
+(1,75,cs),
+(-54,41,o),
+(22,-60,o),
+(77,-25,cs),
+(177,37,o),
+(280,155,o),
+(312,249,cs),
+(422,579,o),
+(91,554,o),
+(11,457,cs)
+);
+}
+);
+width = 358;
+}
+);
+script = sinhala;
+subCategory = Spacing;
+unicode = 3535;
+}

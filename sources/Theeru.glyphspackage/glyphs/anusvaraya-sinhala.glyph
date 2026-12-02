@@ -1,0 +1,84 @@
+{
+category = Mark;
+glyphname = "anusvaraya-sinhala";
+layers = (
+{
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(419,489,o),
+(372,219,cs,{
+"Letterink-NibData" = {
+AngleInDegrees = "360";
+};
+}),
+(339,25,o),
+(81,-27,o),
+(81,152,cs),
+(81,431,o)
+);
+}
+);
+};
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(302,39,o),
+(118,55,o),
+(118,141,cs),
+(118,384,o),
+(371,441,o),
+(336,235,cs)
+);
+},
+{
+closed = 1;
+nodes = (
+(466,537,o),
+(43,478,o),
+(43,162,cs),
+(43,-110,o),
+(376,12,o),
+(409,203,cs)
+);
+}
+);
+width = 459;
+},
+{
+layerId = "E709769C-42F1-4D29-B095-21FC93F07D45";
+shapes = (
+{
+closed = 1;
+nodes = (
+(285,49,o),
+(139,95,o),
+(139,138,cs),
+(139,364,o),
+(347,411,o),
+(318,241,cs)
+);
+},
+{
+closed = 1;
+nodes = (
+(493,568,o),
+(26,495,o),
+(26,165,cs),
+(26,-152,o),
+(397,4,o),
+(430,197,cs)
+);
+}
+);
+width = 461;
+}
+);
+script = sinhala;
+subCategory = Spacing;
+unicode = 3458;
+}

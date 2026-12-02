@@ -1,0 +1,71 @@
+{
+glyphname = backslash;
+layers = (
+{
+background = {
+shapes = (
+{
+closed = 0;
+nodes = (
+(121,566,l,{
+"Letterink-NibData" = {
+AngleInDegrees = "360";
+};
+}),
+(285,-87,l,{
+"Letterink-NibData" = {
+AngleInDegrees = "360";
+};
+})
+);
+}
+);
+};
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(146,612,o),
+(73,617,o),
+(85,567,cs),
+(140,350,o),
+(195,132,o),
+(249,-86,cs),
+(261,-133,o),
+(334,-138,o),
+(322,-88,cs),
+(267,129,o),
+(212,347,o),
+(157,565,cs)
+);
+}
+);
+width = 421;
+},
+{
+layerId = "E709769C-42F1-4D29-B095-21FC93F07D45";
+shapes = (
+{
+closed = 1;
+nodes = (
+(167,678,o),
+(56,685,o),
+(72,610,cs),
+(121,381,o),
+(171,151,o),
+(220,-78,cs),
+(236,-150,o),
+(347,-157,o),
+(331,-82,cs),
+(281,147,o),
+(232,377,o),
+(182,606,cs)
+);
+}
+);
+width = 445;
+}
+);
+unicode = 92;
+}

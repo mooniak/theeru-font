@@ -1,0 +1,43 @@
+{
+glyphname = "rrVocalic-sinhala";
+layers = (
+{
+background = {
+shapes = (
+{
+ref = "rVocalic-sinhala";
+},
+{
+pos = (1098,0);
+ref = "rVocalicMatra-sinhala";
+}
+);
+};
+layerId = m01;
+shapes = (
+{
+ref = "rVocalic-sinhala";
+},
+{
+pos = (1098,0);
+ref = "rVocalicMatra-sinhala";
+}
+);
+width = 1489;
+},
+{
+layerId = "E709769C-42F1-4D29-B095-21FC93F07D45";
+shapes = (
+{
+ref = "rVocalic-sinhala";
+},
+{
+pos = (1118,0);
+ref = "rVocalicMatra-sinhala";
+}
+);
+width = 1509;
+}
+);
+unicode = 3470;
+}

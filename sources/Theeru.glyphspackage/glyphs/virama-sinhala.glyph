@@ -1,0 +1,92 @@
+{
+category = Mark;
+glyphname = "virama-sinhala";
+layers = (
+{
+anchors = (
+{
+name = _virama;
+pos = (-135,533);
+}
+);
+background = {
+anchors = (
+{
+name = _virama;
+pos = (-135,533);
+}
+);
+shapes = (
+{
+closed = 0;
+nodes = (
+(-81,879,l,{
+"Letterink-NibData" = {
+AngleInDegrees = "0";
+};
+}),
+(-135,597,l,{
+"Letterink-NibData" = {
+AngleInDegrees = "0";
+};
+})
+);
+}
+);
+};
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(-36,904,o),
+(-109,940,o),
+(-117,895,cs),
+(-135,801,o),
+(-153,707,o),
+(-171,613,cs),
+(-179,571,o),
+(-107,536,o),
+(-98,581,cs),
+(-80,674,o),
+(-62,768,o),
+(-44,862,cs)
+);
+}
+);
+width = 0;
+},
+{
+anchors = (
+{
+name = _virama;
+pos = (-135,561);
+}
+);
+layerId = "E709769C-42F1-4D29-B095-21FC93F07D45";
+shapes = (
+{
+closed = 1;
+nodes = (
+(-13,920,o),
+(-123,972,o),
+(-136,902,cs),
+(-154,808,o),
+(-172,714,o),
+(-190,620,cs),
+(-203,556,o),
+(-92,505,o),
+(-79,574,cs),
+(-61,668,o),
+(-43,762,o),
+(-25,856,cs)
+);
+}
+);
+width = 0;
+}
+);
+script = sinhala;
+subCategory = Nonspacing;
+unicode = 3530;
+}

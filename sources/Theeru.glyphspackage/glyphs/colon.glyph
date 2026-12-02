@@ -1,0 +1,46 @@
+{
+glyphname = colon;
+layers = (
+{
+background = {
+shapes = (
+{
+pos = (35,421);
+ref = period;
+},
+{
+pos = (-14,14);
+ref = period;
+}
+);
+};
+layerId = m01;
+shapes = (
+{
+pos = (35,421);
+ref = period;
+},
+{
+pos = (-14,14);
+ref = period;
+}
+);
+width = 354;
+},
+{
+layerId = "E709769C-42F1-4D29-B095-21FC93F07D45";
+shapes = (
+{
+pos = (35,421);
+ref = period;
+},
+{
+pos = (-14,14);
+ref = period;
+}
+);
+width = 330;
+}
+);
+unicode = 58;
+}

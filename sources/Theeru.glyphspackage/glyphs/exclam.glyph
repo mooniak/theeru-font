@@ -1,0 +1,83 @@
+{
+glyphname = exclam;
+layers = (
+{
+background = {
+shapes = (
+{
+closed = 0;
+nodes = (
+(194,595,l,{
+"Letterink-NibData" = {
+AngleInDegrees = "360";
+};
+}),
+(105,154,l,{
+"Letterink-NibData" = {
+AngleInDegrees = "360";
+};
+})
+);
+},
+{
+pos = (-76,-74);
+ref = period;
+}
+);
+};
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(239,620,o),
+(166,657,o),
+(157,612,cs),
+(127,465,o),
+(98,318,o),
+(68,171,cs),
+(60,130,o),
+(132,93,o),
+(141,137,cs),
+(171,284,o),
+(200,431,o),
+(230,579,cs)
+);
+},
+{
+pos = (-76,-74);
+ref = period;
+}
+);
+width = 274;
+},
+{
+layerId = "E709769C-42F1-4D29-B095-21FC93F07D45";
+shapes = (
+{
+closed = 1;
+nodes = (
+(302,697,o),
+(191,749,o),
+(179,679,cs),
+(150,522,o),
+(121,364,o),
+(92,207,cs),
+(80,142,o),
+(190,92,o),
+(203,161,cs),
+(232,318,o),
+(261,475,o),
+(290,633,cs)
+);
+},
+{
+pos = (-35,-98);
+ref = period;
+}
+);
+width = 315;
+}
+);
+unicode = 33;
+}
