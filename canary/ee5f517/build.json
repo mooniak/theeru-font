@@ -1,0 +1,164 @@
+{
+  "id": "theeru",
+  "family": "Theeru",
+  "scripts": [
+    "Sinh"
+  ],
+  "version": "1.002",
+  "channel": "canary",
+  "commit": "ee5f5174206dd0fa610740aa387b66e33d419c49",
+  "commit_short": "ee5f517",
+  "ref_name": "dev",
+  "repository": "mooniak/theeru-font",
+  "run_url": "https://github.com/mooniak/theeru-font/actions/runs/47007563568",
+  "actor": "pathumego",
+  "generated_at": "2026-12-03T00:58:47Z",
+  "qa": {
+    "profile": "mooniak",
+    "verdict": "fail",
+    "pass_rate": 79,
+    "counts": {
+      "FAIL": 1,
+      "WARN": 13,
+      "SKIP": 35,
+      "INFO": 12,
+      "PASS": 96
+    },
+    "total_checks": 157
+  },
+  "stage": {
+    "n": 0,
+    "name": "System",
+    "cumulative": 0,
+    "total": 110,
+    "gate_met": true,
+    "kernel_checkable_complete": false,
+    "kernel_complete": null,
+    "unverified_kernel_entries": [
+      "classic-conjuncts",
+      "conjunct-i-forms",
+      "ksha",
+      "rakaransaya",
+      "repaya",
+      "yansaya"
+    ]
+  },
+  "files": [
+    {
+      "path": "fonts/variable/TheeruCANARY[wght].ttf",
+      "format": "ttf",
+      "bytes": 90184,
+      "sha256": "c402d9b14f644a349598b8ddae001c8b4e9ee5a55de806b948ab2833cb241c20",
+      "style": "Regular",
+      "kind": "variable"
+    }
+  ],
+  "proof_gate": {
+    "stage": 0,
+    "gated": true,
+    "shown": [],
+    "withheld": [
+      [
+        "classical-texts",
+        9
+      ],
+      [
+        "conjuncts",
+        9
+      ],
+      [
+        "devanagari-pangram",
+        9
+      ],
+      [
+        "display-strings",
+        4
+      ],
+      [
+        "indo-arabic-numerals",
+        4
+      ],
+      [
+        "kern-pairs",
+        3
+      ],
+      [
+        "libreoffice-ui-strings",
+        4
+      ],
+      [
+        "marks",
+        5
+      ],
+      [
+        "mixed-script",
+        9
+      ],
+      [
+        "multiscript",
+        9
+      ],
+      [
+        "numerals",
+        4
+      ],
+      [
+        "ot-features",
+        9
+      ],
+      [
+        "pali-and-sanskrit-words",
+        9
+      ],
+      [
+        "prose",
+        4
+      ],
+      [
+        "punctuation",
+        4
+      ],
+      [
+        "rakar",
+        9
+      ],
+      [
+        "shape-groups",
+        1
+      ],
+      [
+        "signs-combinations",
+        5
+      ],
+      [
+        "sinhala-alphabet",
+        1
+      ],
+      [
+        "sinhala-pangram",
+        3
+      ],
+      [
+        "spacing_strings",
+        1
+      ],
+      [
+        "structured-texts",
+        4
+      ],
+      [
+        "tamil-pangram",
+        9
+      ],
+      [
+        "test-texts-stages",
+        1
+      ]
+    ],
+    "missing_for_next": [
+      "fam-i-tthi",
+      "fam-i-tti"
+    ],
+    "scripts": []
+  }
+}

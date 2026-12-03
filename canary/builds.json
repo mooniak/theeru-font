@@ -1,0 +1,125 @@
+[
+ {
+  "family": "Theeru",
+  "commit": "ee5f5174206dd0fa610740aa387b66e33d419c49",
+  "commit_short": "ee5f517",
+  "version": "1.002",
+  "generated_at": "2026-12-03T00:58:47Z",
+  "stage": {
+   "n": 0,
+   "name": "System",
+   "cumulative": 0,
+   "total": 110,
+   "gate_met": true,
+   "kernel_checkable_complete": false,
+   "kernel_complete": null,
+   "unverified_kernel_entries": [
+    "classic-conjuncts",
+    "conjunct-i-forms",
+    "ksha",
+    "rakaransaya",
+    "repaya",
+    "yansaya"
+   ]
+  },
+  "qa": {
+   "profile": "mooniak",
+   "verdict": "fail",
+   "pass_rate": 79,
+   "counts": {
+    "FAIL": 1,
+    "WARN": 13,
+    "SKIP": 35,
+    "INFO": 12,
+    "PASS": 96
+   },
+   "total_checks": 157
+  },
+  "run_url": "https://github.com/mooniak/theeru-font/actions/runs/47007563568",
+  "ref_name": "dev",
+  "channel": "canary",
+  "repository": "mooniak/theeru-font"
+ },
+ {
+  "family": "Theeru",
+  "commit": "d8724639e6d95ff532376e4fe562b5a79088abed",
+  "commit_short": "d872463",
+  "version": "1.001",
+  "generated_at": "2026-12-02T23:41:48Z",
+  "stage": {
+   "n": 0,
+   "name": "System",
+   "cumulative": 0,
+   "total": 110,
+   "gate_met": true,
+   "kernel_checkable_complete": false,
+   "kernel_complete": null,
+   "unverified_kernel_entries": [
+    "classic-conjuncts",
+    "conjunct-i-forms",
+    "ksha",
+    "rakaransaya",
+    "repaya",
+    "yansaya"
+   ]
+  },
+  "qa": {
+   "profile": "mooniak",
+   "verdict": "fail",
+   "pass_rate": 79,
+   "counts": {
+    "FAIL": 1,
+    "WARN": 13,
+    "SKIP": 35,
+    "INFO": 12,
+    "PASS": 96
+   },
+   "total_checks": 157
+  },
+  "run_url": "https://github.com/mooniak/theeru-font/actions/runs/46996795538",
+  "ref_name": "dev",
+  "channel": "canary",
+  "repository": "mooniak/theeru-font"
+ },
+ {
+  "family": "Theeru",
+  "commit": "bbda674bb1161ee6145efbf55fd4e9214cbb057a",
+  "commit_short": "bbda674",
+  "version": "1.001",
+  "generated_at": "2026-12-02T23:37:07Z",
+  "stage": {
+   "n": 0,
+   "name": "System",
+   "cumulative": 0,
+   "total": 110,
+   "gate_met": true,
+   "kernel_checkable_complete": false,
+   "kernel_complete": null,
+   "unverified_kernel_entries": [
+    "classic-conjuncts",
+    "conjunct-i-forms",
+    "ksha",
+    "rakaransaya",
+    "repaya",
+    "yansaya"
+   ]
+  },
+  "qa": {
+   "profile": "mooniak",
+   "verdict": "fail",
+   "pass_rate": 79,
+   "counts": {
+    "FAIL": 1,
+    "WARN": 13,
+    "SKIP": 35,
+    "INFO": 12,
+    "PASS": 96
+   },
+   "total_checks": 157
+  },
+  "run_url": "https://github.com/mooniak/theeru-font/actions/runs/46996048360",
+  "ref_name": "dev",
+  "channel": "canary",
+  "repository": "mooniak/theeru-font"
+ }
+]

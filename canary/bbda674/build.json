@@ -1,0 +1,220 @@
+{
+  "id": "theeru",
+  "family": "Theeru",
+  "scripts": [
+    "Sinh"
+  ],
+  "version": "1.001",
+  "channel": "canary",
+  "commit": "bbda674bb1161ee6145efbf55fd4e9214cbb057a",
+  "commit_short": "bbda674",
+  "ref_name": "dev",
+  "repository": "mooniak/theeru-font",
+  "run_url": "https://github.com/mooniak/theeru-font/actions/runs/46996048360",
+  "actor": "pathumego",
+  "generated_at": "2026-12-02T23:37:07Z",
+  "qa": {
+    "profile": "mooniak",
+    "verdict": "fail",
+    "pass_rate": 79,
+    "counts": {
+      "FAIL": 1,
+      "WARN": 13,
+      "SKIP": 35,
+      "INFO": 12,
+      "PASS": 96
+    },
+    "total_checks": 157
+  },
+  "stage": {
+    "n": 0,
+    "name": "System",
+    "cumulative": 0,
+    "total": 110,
+    "gate_met": true,
+    "kernel_checkable_complete": false,
+    "kernel_complete": null,
+    "unverified_kernel_entries": [
+      "classic-conjuncts",
+      "conjunct-i-forms",
+      "ksha",
+      "rakaransaya",
+      "repaya",
+      "yansaya"
+    ]
+  },
+  "files": [
+    {
+      "path": "fonts/ttf/TheeruCANARY-Bold.ttf",
+      "format": "ttf",
+      "bytes": 63276,
+      "sha256": "717acd4610402873cbd2bfe8ad474089645094268dff5a800f09c97e9d15c327",
+      "style": "Bold",
+      "kind": "static"
+    },
+    {
+      "path": "fonts/ttf/TheeruCANARY-Medium.ttf",
+      "format": "ttf",
+      "bytes": 62904,
+      "sha256": "586b9bad285f5a1ea7168b3c99921cf644fa977a75ceb33fc81aaca76d2e4ffa",
+      "style": "Medium",
+      "kind": "static"
+    },
+    {
+      "path": "fonts/ttf/TheeruCANARY-Regular.ttf",
+      "format": "ttf",
+      "bytes": 62452,
+      "sha256": "a3e3e32917a3841d20866c8cf99bc958849fe967aae57b2c0a49ac9367d9fc59",
+      "style": "Regular",
+      "kind": "static"
+    },
+    {
+      "path": "fonts/variable/TheeruCANARY[wght].ttf",
+      "format": "ttf",
+      "bytes": 90184,
+      "sha256": "ecc8408d4a13091759b1a1cf04268aa07496819d7de57d0f581a2c4d371deb6c",
+      "style": "Regular",
+      "kind": "variable"
+    },
+    {
+      "path": "fonts/webfonts/TheeruCANARY-Bold.woff2",
+      "format": "woff2",
+      "bytes": 26512,
+      "sha256": "780f30db7a30e775f7badf93e79d8a41cb47cd79fb186a80c8d663bbaf92870b",
+      "style": "Bold",
+      "kind": "static"
+    },
+    {
+      "path": "fonts/webfonts/TheeruCANARY-Medium.woff2",
+      "format": "woff2",
+      "bytes": 27244,
+      "sha256": "9f69272784e356e825a1b78bd1855a90cc0a7146b4b40041f09791bbc5e5c2c5",
+      "style": "Medium",
+      "kind": "static"
+    },
+    {
+      "path": "fonts/webfonts/TheeruCANARY-Regular.woff2",
+      "format": "woff2",
+      "bytes": 25396,
+      "sha256": "781b7549e69615a710ae795db7d77303bce11465cdb59d8105cce62055229fa5",
+      "style": "Regular",
+      "kind": "static"
+    },
+    {
+      "path": "fonts/webfonts/TheeruCANARY[wght].woff2",
+      "format": "woff2",
+      "bytes": 36288,
+      "sha256": "2955bc48ec8ae812e9ead72187bbdd8c36147e763703665a8fe934a27b959e1a",
+      "style": "Regular",
+      "kind": "variable"
+    }
+  ],
+  "proof_gate": {
+    "stage": 0,
+    "gated": true,
+    "shown": [],
+    "withheld": [
+      [
+        "classical-texts",
+        9
+      ],
+      [
+        "conjuncts",
+        9
+      ],
+      [
+        "devanagari-pangram",
+        9
+      ],
+      [
+        "display-strings",
+        4
+      ],
+      [
+        "indo-arabic-numerals",
+        4
+      ],
+      [
+        "kern-pairs",
+        3
+      ],
+      [
+        "libreoffice-ui-strings",
+        4
+      ],
+      [
+        "marks",
+        5
+      ],
+      [
+        "mixed-script",
+        9
+      ],
+      [
+        "multiscript",
+        9
+      ],
+      [
+        "numerals",
+        4
+      ],
+      [
+        "ot-features",
+        9
+      ],
+      [
+        "pali-and-sanskrit-words",
+        9
+      ],
+      [
+        "prose",
+        4
+      ],
+      [
+        "punctuation",
+        4
+      ],
+      [
+        "rakar",
+        9
+      ],
+      [
+        "shape-groups",
+        1
+      ],
+      [
+        "signs-combinations",
+        5
+      ],
+      [
+        "sinhala-alphabet",
+        1
+      ],
+      [
+        "sinhala-pangram",
+        3
+      ],
+      [
+        "spacing_strings",
+        1
+      ],
+      [
+        "structured-texts",
+        4
+      ],
+      [
+        "tamil-pangram",
+        9
+      ],
+      [
+        "test-texts-stages",
+        1
+      ]
+    ],
+    "missing_for_next": [
+      "fam-i-tthi",
+      "fam-i-tti"
+    ],
+    "scripts": []
+  }
+}
