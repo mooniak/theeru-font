@@ -157,6 +157,10 @@ You get the same data locally: `make test` also writes one small badge file per 
 
 ## Changelog
 
+### v1.002 (2026-12-03)
+
+- **Variable font only.** Theeru now ships as one variable font with a weight axis (`Theeru[wght].ttf`) in place of the separate Regular, Medium and Bold files. The glyphs are the same as v1.001. If you installed v1.001, uninstall the three static fonts first so the old and new versions don't conflict.
+
 ### v1.001 (2026-12-03)
 
 - **Smaller at the same point size.** The outlines are scaled ×0.7014 so Theeru's body height matches the rest of the Mooniak catalogue (ink top of ප: 816 → 573 per 1000 units). Text set in v1.000 comes out smaller; raise the point size by about 1.4× to keep the old look.
